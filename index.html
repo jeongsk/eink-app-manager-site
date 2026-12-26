@@ -152,6 +152,19 @@
  ]
 }
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WB7XP9RH27"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('js',new Date());
+gtag('config','G-WB7XP9RH27',{allow_google_signals:false,allow_ad_personalization_signals:false});
+document.addEventListener('click',function(e){
+var a=e.target;while(a&&a.nodeName!=='A')a=a.parentNode;
+if(!a||a.hostname===location.hostname)return;
+if(a.className==='download')gtag('event','apk_download',{app_version:'0.3.0'});
+else gtag('event','outbound_link',{link_url:a.href});
+});
+</script>
 <style>
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:#fff;color:#000;font:20px/1.65 sans-serif;word-break:keep-all;overflow-wrap:break-word;word-wrap:break-word}
@@ -286,6 +299,7 @@ footer p:first-child{border-top:3px solid #000;padding-top:16px}
 <footer>
 <p>Eink 매니저는 개인이 만든 비공식 도구예요. 알라딘, 리디, 밀리의서재, 교보문고, 예스24, KOReader, DinoReader, Readest, Onyx와 제휴하지 않았어요. 각 이름은 해당 회사나 개발자의 것이에요.</p>
 <p>문의: <a href="https://github.com/jeongsk/eink-app-manager-site/issues">GitHub Issues</a></p>
+<p>이 홈페이지는 방문 통계를 보려고 Google Analytics를 써요. 광고에는 쓰지 않아요.</p>
 </footer>
 </body>
 </html>
